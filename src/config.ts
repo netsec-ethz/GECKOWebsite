@@ -10,7 +10,7 @@ export const site = {
 
   author: 'Pablo Tanner',
   thesisTitle: 'ETH Zurich',
-  githubUrl: 'https://github.com/pablotanner',
+  githubUrl: 'https://github.com/netsec-ethz/GECKOWebsite',
   thesisPdfUrl: '#', // e.g. 'assets/thesis.pdf' or an external URL
   geopkiUrl: 'https://github.com/netsec-ethz/geopki',
 
